@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these reproducibility materials, please cite the authors and associated manuscript when available."
+title: "Design Methodology and Performance Evaluation of Active Disturbance Rejection Control for a Non-Minimum-Phase Landsman DC–DC Converter"
+type: software
+version: "0.2.0"
+authors:
+  - family-names: "González Niño"
+    given-names: "Mario Eduardo"
+    orcid: "https://orcid.org/0000-0002-0591-1423"
+  - family-names: "Cárdenas Correa"
+    given-names: "Edwin Francis"
+    orcid: "https://orcid.org/0000-0003-3061-3513"
+  - family-names: "Torres Barahona"
+    given-names: "Edgar Absalón"
+    orcid: "https://orcid.org/0000-0001-9061-8477"
+  - family-names: "Patarroyo Gutiérrez"
+    given-names: "Luis David"
+    orcid: "https://orcid.org/0000-0002-1557-5929"
+  - family-names: "Sierra Herrera"
+    given-names: "Oscar Humberto"
+    orcid: "https://orcid.org/0000-0003-2710-120X"
