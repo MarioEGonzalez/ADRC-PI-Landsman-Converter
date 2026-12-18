@@ -234,14 +234,6 @@ The reported results are based on numerical simulations. The operating-grid asse
 
 Likewise, total variation is a measure of the recorded control command and should not be interpreted directly as switching losses or converter efficiency.
 
-## Citation
-
-If you use these models, scripts, or numerical results in your research, please cite the associated manuscript:
-
-> González Niño, M. E.; Cárdenas Correa, E. F.; Torres Barahona, E. A.; Patarroyo Gutiérrez, L. D.; Sierra Herrera, O. H. Design Methodology and Performance Evaluation of Active Disturbance Rejection Control for a Non-Minimum-Phase Landsman DC–DC Converter.
-
-Additional publication metadata will be incorporated upon publication.
-
 ## License
 
 The software and data license will be established following author and institutional approval. Third-party software and components remain subject to their respective licenses.
