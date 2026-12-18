@@ -1,0 +1,19 @@
+Parametro,Valor
+SolverType,Variable-step
+Solver,ode23t
+StartTime,0.0
+StopTime,0.1
+FixedStep,auto
+MaxStep,1e-6
+MinStep,auto
+RelTol,1e-5
+AbsTol,auto
+ReturnWorkspaceOutputs,off
+SaveTime,on
+TimeSaveName,tout
+SignalLogging,on
+SignalLoggingName,logsout
+Dirty,off
+SimulationStatus,stopped
+MATLAB,23.2.0.2409890 (R2023b) Update 3
+Fuente_senales,base workspace

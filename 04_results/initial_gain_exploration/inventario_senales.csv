@@ -1,0 +1,13 @@
+Senal,Fuente,Muestras,Inicio_s,Fin_s,Pasos_no_positivos,Estado
+pidatos,base workspace,100001,0,0.1,0,OK
+adrcdatos,base workspace,100001,0,0.1,0,OK
+controlpid,base workspace,100001,0,0.1,0,OK
+controladrc,base workspace,100001,0,0.1,0,OK
+IAEPI,base workspace,100001,0,0.1,0,OK
+IAEADRC,base workspace,100001,0,0.1,0,OK
+ISEPI,base workspace,100001,0,0.1,0,OK
+ISEADRC,base workspace,100001,0,0.1,0,OK
+ITAEPI,base workspace,100001,0,0.1,0,OK
+ITAEADRC,base workspace,100001,0,0.1,0,OK
+ITSEPI,base workspace,100001,0,0.1,0,OK
+ITSEADRC,base workspace,100001,0,0.1,0,OK
